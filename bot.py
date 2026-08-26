@@ -75,4 +75,4 @@ def analyze(message):
     except Exception as e:
         bot.reply_to(message, f"Error: {e}\nUse: /analyze XAUUSD=X")
 
-bot.polling()
+bot.polling(none_stop=True, interval=0)
