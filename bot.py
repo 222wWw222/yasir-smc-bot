@@ -4,8 +4,8 @@ import pandas as pd
 import numpy as np
 import ta
 
-TOKEN = "8352788969:AAE7VpqKblXSwgV3SBQA89OjRHR3iau0-x8"
-bot = telebot.TeleBot(TOKEN)
+import os
+    TOKEN = os.environ.get("BOT_TOKEN")
 
 def find_swing(df):
     df['swing_high'] = df['High'][(df['High'].shift(1) < df['High']) & (df['High'].shift(-1) < df['High'])]
