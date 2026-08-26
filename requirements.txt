@@ -1,5 +1,4 @@
 pyTelegramBotAPI
-yfinance
-pandas
-ta
-numpy
+    yfinance
+    pandas
+    matplotlib
